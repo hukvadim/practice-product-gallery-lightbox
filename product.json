@@ -1,0 +1,42 @@
+{
+  "sofa": {
+    "title": "Навчальний диван",
+    "images": [
+      {
+        "src": "images/front.svg",
+        "thumb": "images/front-thumb.svg",
+        "alt": "Диван спереду"
+      },
+      {
+        "src": "images/left.svg",
+        "thumb": "images/left-thumb.svg",
+        "alt": "Диван зліва"
+      },
+      {
+        "src": "images/right.svg",
+        "thumb": "images/right-thumb.svg",
+        "alt": "Диван справа"
+      },
+      {
+        "src": "images/back.svg",
+        "thumb": "images/back-thumb.svg",
+        "alt": "Диван ззаду"
+      },
+      {
+        "src": "images/detail.svg",
+        "thumb": "images/detail-thumb.svg",
+        "alt": "Подушки дивана"
+      }
+    ]
+  },
+  "chair": {
+    "title": "Навчальне крісло",
+    "images": [
+      {
+        "src": "images/chair.svg",
+        "thumb": "images/chair-thumb.svg",
+        "alt": "Крісло спереду"
+      }
+    ]
+  }
+}
